@@ -1,154 +1,164 @@
-📌 Project Title
+![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
+![Gemini AI](https://img.shields.io/badge/Gemini-AI-green?logo=google)
 
-Structural Defects Identification using AI (Gemini + Streamlit)
+--
 
-🏗️ Project Description
+# 📌 Structural Defects Identification using AI (Gemini + Streamlit)
 
-This project is an AI-assisted structural defect identification system designed for the construction industry.
-It allows users to upload images of buildings or structures and automatically generates a professional structural inspection report.
+## 🏗️ Project Description
 
-The system uses Google Gemini Vision (Generative AI) to analyze images and identify possible structural defects such as cracks, spalling, corrosion, honeycombing, etc., and provides actionable insights. 
+This project is an **AI-assisted structural defect identification system** designed for the construction industry. It allows users to upload images of buildings or structures and automatically generates a **professional structural inspection report**.
 
+The system uses **Google Gemini Vision (Generative AI)** to analyze images and identify possible structural defects such as **cracks, spalling, corrosion, honeycombing**, etc., and provides **actionable engineering insights**.
 
-🔗 App Link
+---
+
+## 🔗 App Link
 
 You can access the live Streamlit application here:
 
-👉 Structural Defect Identification App
-https://structuraldefect.streamlit.app/
+👉 **Structural Defect Identification App**
+[https://structuraldefect.streamlit.app/](https://structuraldefect.streamlit.app/)
 
+---
 
-
-🎯 Problem Statement
+## 🎯 Problem Statement
 
 Manual structural inspection is:
 
-Time-consuming
+* ⏱️ Time-consuming
+* 💰 Costly
+* 👷 Dependent on expert availability
 
-Costly
+This project automates the **initial defect analysis using AI**, helping engineers and construction professionals get **faster and more accessible preliminary assessments**.
 
-Dependent on expert availability
+---
 
-This project automates the initial defect analysis using AI, helping engineers and construction professionals get faster preliminary assessments.
+## 🚀 Features
 
-🚀 Features
+* Upload construction / structure images
+* AI-based defect detection and classification
+* Severity analysis (**Low / Medium / High**)
+* Short-term & long-term repair solutions
+* Estimated cost and implementation time (**INR**)
+* Preventive measures for future defects
+* Auto-generated inspection report
+* Downloadable report file
 
-Upload construction/structure images
+---
 
-AI-based defect detection and classification
+## 🧠 Technologies Used
 
-Severity analysis (Low / Medium / High)
+* **Python**
+* **Streamlit** – Web application framework
+* **Google Gemini Vision (Generative AI)**
+* **PIL (Python Imaging Library)**
+* **dotenv** – Secure API key handling
 
-Short-term & long-term repair solutions
+---
 
-Estimated cost and implementation time (INR)
+## 🛠️ Project Workflow
 
-Preventive measures for future defects
+1. User uploads an image of a structure
+2. User enters report details (title, prepared by, prepared for)
+3. AI analyzes the image using Gemini Vision
+4. Structural defects are identified and classified
+5. A structured inspection report is generated
+6. User downloads the generated report
 
-Auto-generated inspection report
+---
 
-Downloadable report file
+## 📂 Project Structure
 
-🧠 Technologies Used
-
-Python
-
-Streamlit – Web application framework
-
-Google Gemini (Generative AI Vision)
-
-PIL (Python Imaging Library)
-
-dotenv – Secure API key handling
-
-🛠️ Project Workflow
-
-User uploads an image of a structure
-
-User enters report details (title, prepared by, prepared for)
-
-AI analyzes the image using Gemini Vision
-
-Structural defects are identified and classified
-
-A structured inspection report is generated
-
-User downloads the generated repo
-
-
-📂 Project Structure
+```
 ├── app.py
 ├── .env
 ├── requirements.txt
 ├── README.md
+```
 
+---
 
-⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
-1️⃣ Clone the Repository
+### 1️⃣ Clone the Repository
+
+```bash
 git clone https://github.com/your-username/structural-defect-ai.git
 cd structural-defect-ai
+```
 
-2️⃣ Create Virtual Environment (Optional but Recommended)
+### 2️⃣ Create Virtual Environment (Optional but Recommended)
+
+```bash
 python -m venv .venv
 source .venv/Scripts/activate   # Windows
+```
 
-3️⃣ Install Dependencies
+### 3️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-🔐 API Key Setup
+---
 
-Create a .env file in the root directory and add:
+## 🔐 API Key Setup
+
+Create a `.env` file in the root directory and add:
+
+```
 GOOGLE_API_KEY=your_google_gemini_api_key
-⚠️ Do NOT upload .env to GitHub
+```
 
+⚠️ **Do NOT upload `.env` to GitHub**
 
+---
 
-▶️ Run the Application
+## ▶️ Run the Application
+
+```bash
 streamlit run app.py
+```
 
+---
 
-🖼️ How to Use
+## 🖼️ How to Use
 
-Open the Streamlit app in browser
+1. Open the Streamlit app in your browser
+2. Upload an image (JPG / PNG)
+3. Enter report details
+4. Click **Generate Report**
+5. Download the generated report
 
-Upload an image (JPG / PNG)
+---
 
-Enter report details
+## 📄 Sample Output
 
-Click Generate Report
+* Identified structural defects
+* Severity and impact analysis
+* Repair solutions with cost & time estimates
+* Preventive recommendations
 
-Download the generated report
+---
 
-📄 Sample Output
+## 📌 Future Enhancements
 
-Identified structural defects
+* PDF & Word document export
+* Multi-image analysis
+* Defect localization using bounding boxes
+* Database storage for inspection history
+* User authentication system
 
-Severity and impact analysis
+---
 
-Repair solutions with cost & time estimates
+## 👩‍💻 Author
 
-Preventive recommendations
-
-📌 Future Enhancements
-
-PDF & Word document export
-
-Multi-image analysis
-
-Defect localization using bounding boxes
-
-Database storage for inspection history
-
-User authentication system
-
-
-
-👩‍💻 Author
-
-Alisha Verma
-📧 Email: alishavmca2024@gmail.com
+**Alisha Verma**
+📧 Email: [alishavmca2024@gmail.com](mailto:alishavmca2024@gmail.com)
 💻 GitHub: alishaverma28
 
+---
 
-
+⭐ *This project demonstrates the real-world application of Generative AI in construction and structural engineering.*
