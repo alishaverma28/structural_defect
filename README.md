@@ -2,8 +2,6 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
 ![Gemini AI](https://img.shields.io/badge/Gemini-AI-green?logo=google)
 
---
-
 # 📌 Structural Defects Identification using AI (Gemini + Streamlit)
 
 ## 🏗️ Project Description
